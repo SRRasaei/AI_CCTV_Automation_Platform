@@ -1,0 +1,8 @@
+{
+  "host": "192.168.1.9",
+  "port": 554,
+  "username": "admin",
+  "password": "111111",
+  "rtsp_template": "custom",
+  "rtsp_path": "/mode=real&idc={channel}&ids=1"
+}

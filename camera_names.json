@@ -1,0 +1,34 @@
+{
+  "1": {
+    "name_fa": "ورودی ساختمان",
+    "name_en": "Building Entrance"
+  },
+  "2": {
+    "name_fa": "پارکینگ",
+    "name_en": "Parking"
+  },
+  "3": {
+    "name_fa": "کوچه",
+    "name_en": "Alley"
+  },
+  "4": {
+    "name_fa": "حیاط",
+    "name_en": "Yard"
+  },
+  "5": {
+    "name_fa": "راه‌پله",
+    "name_en": "Stairway"
+  },
+  "6": {
+    "name_fa": "تراس",
+    "name_en": "Terrace"
+  },
+  "7": {
+    "name_fa": "کوچه سمت راست",
+    "name_en": "Right Alley"
+  },
+  "8": {
+    "name_fa": "کوچه سمت چپ",
+    "name_en": "Left Alley"
+  }
+}

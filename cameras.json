@@ -1,0 +1,82 @@
+{
+  "1": {
+    "name_fa": "ورودی ساختمان",
+    "name_en": "Building Entrance",
+    "channel": 1,
+    "detection_type": "person",
+    "light_gpio_pin": 17,
+    "light_on_duration": 120,
+    "confidence_threshold": 0.55,
+    "min_detection_area": 3000
+  },
+  "2": {
+    "name_fa": "پارکینگ",
+    "name_en": "Parking",
+    "channel": 2,
+    "detection_type": "vehicle",
+    "light_gpio_pin": 27,
+    "light_on_duration": 180,
+    "confidence_threshold": 0.50,
+    "min_detection_area": 8000
+  },
+  "3": {
+    "name_fa": "کوچه",
+    "name_en": "Alley",
+    "channel": 3,
+    "detection_type": "vehicle",
+    "light_gpio_pin": 22,
+    "light_on_duration": 150,
+    "confidence_threshold": 0.50,
+    "min_detection_area": 6000
+  },
+  "4": {
+    "name_fa": "حیاط",
+    "name_en": "Yard",
+    "channel": 4,
+    "detection_type": "person",
+    "light_gpio_pin": 23,
+    "light_on_duration": 90,
+    "confidence_threshold": 0.60,
+    "min_detection_area": 2500
+  },
+  "5": {
+    "name_fa": "راه‌پله",
+    "name_en": "Stairway",
+    "channel": 5,
+    "detection_type": "person",
+    "light_gpio_pin": 24,
+    "light_on_duration": 60,
+    "confidence_threshold": 0.65,
+    "min_detection_area": 2000
+  },
+  "6": {
+    "name_fa": "تراس",
+    "name_en": "Terrace",
+    "channel": 6,
+    "detection_type": "person",
+    "light_gpio_pin": 25,
+    "light_on_duration": 120,
+    "confidence_threshold": 0.60,
+    "min_detection_area": 2500
+  },
+  "7": {
+    "name_fa": "کوچه سمت راست",
+    "name_en": "Right Alley",
+    "channel": 7,
+    "detection_type": "vehicle",
+    "light_gpio_pin": 8,
+    "light_on_duration": 150,
+    "confidence_threshold": 0.50,
+    "min_detection_area": 6000
+  },
+  "8": {
+    "name_fa": "کوچه سمت چپ",
+    "name_en": "Left Alley",
+    "channel": 8,
+    "detection_type": "vehicle",
+    "light_gpio_pin": 7,
+    "light_on_duration": 150,
+    "confidence_threshold": 0.50,
+    "min_detection_area": 6000
+  }
+}

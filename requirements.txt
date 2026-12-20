@@ -1,0 +1,30 @@
+cryptography>=41.0.0
+numpy>=1.24.0
+opencv-python>=4.8.0
+kivy>=2.3.0
+arabic-reshaper>=3.0.0
+python-bidi>=0.4.2
+Pillow>=10.0.0
+
+# Web dashboard
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+websockets>=12.0
+
+# Development and tests
+pytest>=8.0.0
+
+# Raspberry Pi only (GPIO control)
+RPi.GPIO>=0.7.0; platform_system=="Linux"
+
+# Optional: YOLOv8/v11 detection (person/vehicle/fire)
+ultralytics>=8.0.0
+
+# Optional: LPR OCR backends (pick at least one)
+easyocr>=1.7.0
+paddleocr>=2.7.0
+pytesseract>=0.3.10
+
+# Fire/smoke training tools
+PyYAML>=6.0.0
+matplotlib>=3.8.0

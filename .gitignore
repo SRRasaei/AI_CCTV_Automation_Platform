@@ -1,0 +1,60 @@
+# ─── فایل‌های حساس — هرگز commit نشوند ───────────────────────────────────────
+network_settings.json
+cameras.json
+cameras.json.bak
+camera_settings.json
+app_settings.json
+clip_settings.json
+*.env
+.env*
+*.key
+*.pem
+
+# ─── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+.mypy_cache/
+.pytest_cache/
+
+# ─── محیط مجازی ───────────────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+
+# ─── IDE ──────────────────────────────────────────────────────────────────────
+.vs/
+.vscode/
+.idea/
+*.swp
+
+# ─── Kivy ─────────────────────────────────────────────────────────────────────
+*.kv~
+.kivy/
+
+# ─── خروجی‌های تست ────────────────────────────────────────────────────────────
+test_cam_*.jpg
+test_frame.jpg
+snapshots/
+clips/
+logs/
+*.db
+*.db-shm
+*.db-wal
+*.avi
+*.mp4
+*.prof
+
+# ─── لاگ ──────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ─── داده و مدل خصوصی/آموزشی ─────────────────────────────────────────────────
+fire_smoke_training/cameras_for_negatives.json
+fire_smoke_training/runs/
+fire_smoke_training/verify_output/
+fire_smoke_training/test_snapshots/
+rtsp_test_output/
+eval_output/
+*.pt

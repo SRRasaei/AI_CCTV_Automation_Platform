@@ -1,0 +1,10 @@
+{
+  "host": "",
+  "port": 554,
+  "username": "",
+  "password_enc": "",
+  "rtsp_template": "Hikvision",
+  "rtsp_path": "/Streaming/Channels/{channel}01",
+  "telegram_token": "",
+  "telegram_chat_id": ""
+}

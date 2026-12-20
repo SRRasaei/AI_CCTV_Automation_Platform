@@ -1,0 +1,72 @@
+{
+  "1": {
+    "name_fa": "ورودی ساختمان",
+    "name_en": "Building Entrance",
+    "channel": 1,
+    "enabled": true,
+
+    "detection_type": ["person", "vehicle"],
+    "confidence_threshold": 0.55,
+    "min_detection_area": 3000,
+
+    "light_gpio_pin": 17,
+    "light_on_duration": 120,
+
+    "outputs": [
+      {"label": "روشنایی ورودی", "event": "PERSON_DETECTED",  "gpio_pin": 17, "duration": 120, "schedule": true},
+      {"label": "زنگ هشدار",     "event": "INTRUSION",        "gpio_pin": 27, "duration": 5,   "schedule": false},
+      {"label": "درب پارکینگ",   "event": "ACCESS_GRANTED",   "gpio_pin": 22, "duration": 10,  "schedule": false}
+    ],
+
+    "lpr_enabled": true,
+    "lpr_backend": "easyocr",
+    "authorized_plates": ["EXAMPLE-PLATE-1"],
+
+    "yolo_model": "yolov8n.pt",
+    "yolo_classes": null,
+    "yolo_device": "cpu",
+
+    "fire_detection_mode": "traditional",
+    "fire_yolo_model": "fire.pt",
+
+    "roi_polygon": [[100, 120], [700, 120], [700, 400], [100, 400]],
+    "intrusion_enabled": true,
+
+    "people_count_enabled": true,
+    "people_count_line_y": 240
+  },
+  "2": {
+    "name_fa": "پارکینگ",
+    "name_en": "Parking Lot",
+    "channel": 2,
+    "enabled": true,
+
+    "detection_type": "vehicle",
+    "confidence_threshold": 0.50,
+    "min_detection_area": 6000,
+
+    "light_gpio_pin": 23,
+    "light_on_duration": 180,
+
+    "outputs": [
+      {"label": "روشنایی پارکینگ", "event": "VEHICLE_DETECTED", "gpio_pin": 23, "duration": 180, "schedule": true}
+    ],
+
+    "lpr_enabled": true,
+    "lpr_backend": "easyocr",
+    "authorized_plates": [],
+
+    "yolo_model": "yolov8n.pt",
+    "yolo_classes": [2, 3, 5, 7],
+    "yolo_device": "cpu",
+
+    "fire_detection_mode": "traditional",
+    "fire_yolo_model": "fire.pt",
+
+    "roi_polygon": [],
+    "intrusion_enabled": false,
+
+    "people_count_enabled": false,
+    "people_count_line_y": 240
+  }
+}
